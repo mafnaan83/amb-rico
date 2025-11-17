@@ -143,7 +143,7 @@ export default function ContactPage() {
                   <h2 className="text-lg font-semibold text-gray-500">
                     Contact us
                   </h2>
-                  <p className="text-gray-600">info@ambas-intl.com</p>
+                  <p className="text-gray-600">sales@amb-intl.com</p>
                   <p className="text-gray-600">+966 53 289 0308</p>
                 </div>
               </FadeInWhenVisible>

@@ -77,10 +77,9 @@ export default function Footer() {
             <h3 className="text-xl font-semibold text-gray-800 mb-4">
               Contact
             </h3>
-            <p className="text-gray-700 text-lg">
-              Email: info@ambassadorinternational.sa
-            </p>
+            <p className="text-gray-700 text-lg">Email: sales@amb-intl.com</p>
             <p className="text-gray-700 text-lg">Phone: +966 53 289 0308</p>
+            <p className="text-gray-700 text-lg">Whatsapp: +966 53 289 0308</p>
           </div>
 
           {/* Social links */}
